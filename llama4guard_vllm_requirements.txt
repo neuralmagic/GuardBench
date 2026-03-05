@@ -215,7 +215,7 @@ watchfiles==1.1.1
 wcwidth==0.5.3
 websockets==16.0
 word2number==1.1
-xgrammar==0.1.29
+xgrammar==0.1.32
 xxhash==3.6.0
 yarl==1.22.0
 zstandard==0.25.0
